@@ -7,7 +7,7 @@ export const CallToAction = () => {
    return(
     <div className="bg-black text-white py-[72px] sm:py-24 text-center">
       <div className=" max-w-xl mx-auto relative">
-        <Image src={HelixImage} alt='' className='absolute left-[calc(100%+36px)] top-6'/>
+        <Image src={HelixImage} alt='' className='absolute left-[calc(100%+36px)] top-6 hidden sm:flex'/>
         <Image src={emojiStarImage} alt=''  className='absolute -top-[120px] right-[calc(100%+24px)]'/> 
         <h2 className="text-center font-bold text-5xl sm:text-6xl tracking-tighter">Get instant access</h2>
         <p className="text-white/70 text-xl mt-5">

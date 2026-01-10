@@ -20,7 +20,7 @@ export const LogoTicker = () => {
     <div className="bg-black text-white py-[72px] sm:py-24 bg-gradient-to-b from-[#5D2CA8_0%] to-black">
       <div>
         <h2 className="text-2xl tracking-tighter font-bold text-center text-white/80">
-        Trusted by the world's most innovative teams</h2>
+        Trusted by the worldDon&apos;t s most innovative teams</h2>
         <div className="overflow-hidden mt-9 before:content-[''] after:content-[''] before:absolute after:absolute before:h-full after:h-full before:w-5 after:w-5  relative  after:right-0 before:left-0 after:top-0 before:top-0 before:bg-[linear-gradient(to_right,#000,[#A46EDB])] after:bg-[linear-gradient(to_left,#000,[#A46EDB])]">
           <div className="flex gap-10 sm:gap-18 justify-center">
           {images.map(({ src, alt }, index) => (
